@@ -1,0 +1,43 @@
+ublic class Test {
+
+    public static void main(String[] args) {
+         // 1. 创建一个 4 行 5 列 的二维布尔数组（你可以改大小）
+        boolean[][] arr = {
+            {true, false, true, false, true},
+            {false, true, false, true, false},
+            {true, true, false, false, true},
+            {false, false, true, true, false}
+        };
+
+        // 2. 先打印 列号（顶部标题）
+        System.out.print("  "); // 前面空两格，对齐行号
+        for (int col = 0; col < arr[0].length; col++) {
+            System.out.print(col + " "); // 打印 0 1 2 3 4...
+        }
+        System.out.println(); // 换行
+
+        // 3. 遍历二维数组，打印内容 + 行号
+        for (int row = 0; row < arr.length; row++) {
+            System.out.print(row + " "); // 打印 行号
+
+            // 遍历每一列
+            for (int col = 0; col < arr[row].length; col++) {
+                if (arr[row][col] == true) {
+                    System.out.print("* "); // true → 打印 *
+                } else {
+                    System.out.print("  "); // false → 打印 空格
+                }
+            }
+            System.out.println(); // 一行打完换行
+        }
+    }
+
+       
+}
+输出结果
+  0 1 2 3 4
+0 *   *   *
+1   *   *
+2 * *     *
+3     * *
+PS D:\1\algs4-java>
