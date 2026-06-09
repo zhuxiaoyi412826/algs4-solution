@@ -1,8 +1,0 @@
-public static int lg(int n){
-    int count = 0;
-    while(N >=2){
-    N = N/2;
-    count++;
-}
-return count;
-}
